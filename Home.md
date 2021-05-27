@@ -1,7 +1,7 @@
 Welcome to the QHYAstroImager wiki!
 
-# Qt versions 
-## version check 
+## Qt versions 
+### version check 
 `qmake -v`
 you may need to install qtchooser to use different version of Qt
 
