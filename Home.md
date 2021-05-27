@@ -44,3 +44,10 @@ but gcc-6 is not enough!
     sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 70 --slave /usr/bin/g++ g++ /usr/bin/g++-7
 
 
+## Windows CMake
+
+show where CMake find packages
+
+    set(CMAKE_FIND_DEBUG_MODE 1) 
+https://github.com/278261631/QHYAstroImager/wiki/Home/_history
+* CMAKE_MODULE_PATH  is not tested for now
