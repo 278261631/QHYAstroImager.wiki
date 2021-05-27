@@ -3,22 +3,21 @@ Welcome to the QHYAstroImager wiki!
 ## Qt versions 
 ### version check 
 
-`qmake -v`
+    `qmake -v`
 
 you may need to install qtchooser to use different version of Qt
 
-`sudo apt install qtcreator`
+    `sudo apt install qtcreator`
 
 example
 
-`sudo nano /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf`
+    `sudo nano /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf`
 
 then type Qt path  
 using https://download.qt.io/archive/qt/5.14/5.14.1/
 
-`/home/path/Qt5.14.1/5.14.1/gcc_64/bin`
-
-`/home/path/Qt5.14.1/5.14.1/gcc_64/lib`
+    `/home/path/Qt5.14.1/5.14.1/gcc_64/bin`
+    `/home/path/Qt5.14.1/5.14.1/gcc_64/lib`
 
 
 ## Qt5 cmake package
@@ -30,18 +29,18 @@ cmake may can not find these files
 
 one way to solve this is add -DCMAKE_PREFIX_PATH to cmake command
 
-`cmake -DCMAKE_PREFIX_PATH="/home/path/Qt5.14.1/5.14.1/gcc_64/" ../..`
+    `cmake -DCMAKE_PREFIX_PATH="/home/path/Qt5.14.1/5.14.1/gcc_64/" ../..`
 
 ## C++ error -Wnull-dereference
 
 according to https://askubuntu.com/questions/781972/how-can-i-update-gcc-5-3-to-6-1
 but gcc-6 is not enough!
 
-`sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
-`sudo apt update`
-`sudo apt install gcc-6`
+    `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
+    `sudo apt update`
+    `sudo apt install gcc-6`
 
-`sudo apt install g++-6`
-`sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6 `
+    `sudo apt install g++-6`
+    `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6 `
 
 
