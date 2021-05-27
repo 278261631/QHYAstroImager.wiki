@@ -32,4 +32,16 @@ one way to solve this is add -DCMAKE_PREFIX_PATH to cmake command
 
 `cmake -DCMAKE_PREFIX_PATH="/home/path/Qt5.14.1/5.14.1/gcc_64/" ../..`
 
+## C++ error -Wnull-dereference
+
+according to https://askubuntu.com/questions/781972/how-can-i-update-gcc-5-3-to-6-1
+but gcc-6 is not enough!
+
+`sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
+`sudo apt update`
+`sudo apt install gcc-6`
+
+`sudo apt install g++-6`
+`sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6 `
+
 
