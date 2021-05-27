@@ -21,4 +21,15 @@ using https://download.qt.io/archive/qt/5.14/5.14.1/
 `/home/path/Qt5.14.1/5.14.1/gcc_64/lib`
 
 
+## Qt5 cmake package
+
+cmake may can not find these files
+
+    `Qt5Config.cmake`
+    `qt5-config.cmake`
+
+one way to solve this is add -DCMAKE_PREFIX_PATH to cmake command
+
+`cmake -DCMAKE_PREFIX_PATH="/home/path/Qt5.14.1/5.14.1/gcc_64/" ../..`
+
 
