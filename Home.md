@@ -7,7 +7,7 @@ Welcome to the QHYAstroImager wiki!
 
 you may need to install qtchooser to use different version of Qt
 
-    sudo apt install qtcreator
+    sudo apt install qtchooser 
 
 example
 
